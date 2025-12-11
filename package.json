@@ -1,0 +1,36 @@
+{
+  "name": "oasehub",
+  "version": "0.1.0",
+  "description": "Event & Style Operations Hub for Oasestyling & Oaseverhuur",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "start": "cd server && npm start",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "keywords": [
+    "event",
+    "styling",
+    "inventory",
+    "management"
+  ],
+  "author": "Oasestyling",
+  "license": "PRIVATE",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.2.3",
+    "drizzle-kit": "^0.31.8"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.1",
+    "postgres": "^3.4.7"
+  }
+}

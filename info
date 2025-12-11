@@ -1,0 +1,3 @@
+postgresql database: osasedb
+postgresql password: root
+postgresql port: 5433

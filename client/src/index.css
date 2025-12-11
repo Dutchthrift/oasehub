@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm Luxury Theme */
+    --background: 40 10% 98%;
+    /* #FAFAF9 (Stone-50) - Warm Off-white */
+    --foreground: 30 10% 15%;
+    /* #2A2622 (Charcoal) */
+
+    --card: 0 0% 100%;
+    /* #FFFFFF */
+    --card-foreground: 30 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 10% 15%;
+
+    --primary: 30 15% 18%;
+    /* #352F2B (Deep Warm Charcoal) */
+    --primary-foreground: 40 10% 98%;
+
+    --secondary: 30 10% 94%;
+    /* #EFEEEC (Stone-100) */
+    --secondary-foreground: 30 15% 18%;
+
+    --muted: 30 10% 94%;
+    --muted-foreground: 30 5% 45%;
+    /* #76716D (Stone-500) */
+
+    --accent: 14 55% 55%;
+    /* #C67456 (Muted Terra) */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 8% 90%;
+    /* #E6E5E3 (Stone-200) */
+    --input: 30 8% 90%;
+    --ring: 14 55% 55%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Dark mode aligned with Stone palette */
+    --background: 30 10% 10%;
+    /* #1C1917 */
+    --foreground: 40 10% 98%;
+
+    --card: 30 10% 12%;
+    --card-foreground: 40 10% 98%;
+
+    --popover: 30 10% 12%;
+    --popover-foreground: 40 10% 98%;
+
+    --primary: 40 10% 98%;
+    --primary-foreground: 30 10% 10%;
+
+    --secondary: 30 10% 15%;
+    --secondary-foreground: 40 10% 98%;
+
+    --muted: 30 10% 20%;
+    --muted-foreground: 30 5% 64%;
+
+    --accent: 14 62% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 10% 20%;
+    --input: 30 10% 20%;
+    --ring: 14 62% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-muted/30;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-stone-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-stone-400;
+}
